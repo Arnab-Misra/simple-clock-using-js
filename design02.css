@@ -1,0 +1,27 @@
+body{
+    margin: 0px;
+    border: 0px;
+
+}
+
+.hero{
+background:linear-gradient(124deg ,rgb(21, 12, 179),rgb(47, 29, 113) ); 
+    color:aliceblue
+    width:100px;
+    min-height:100vh;
+    
+   
+}
+.clock{
+    color: aliceblue;
+    align-items: center;
+    position: absolute;
+    right:470px;
+    top: 180px;
+    background: rgb(89, 43, 104);
+    width: 450x;
+    border-radius:10px ;
+    margin: 50px;
+    padding: 70px;
+    font-weight: bold;
+}
